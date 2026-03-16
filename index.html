@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Вероника</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#d7d7d7,#f5f5f5,#bfbfbf);
+}
+
+.container{
+    text-align:center;
+}
+
+button{
+    font-size:22px;
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#ffffff;
+    color:#444;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.card{
+    display:none;
+    margin-top:30px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    max-width:420px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+    animation:fade 1s ease;
+}
+
+img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+<script>
+function showCard(){
+    document.getElementById("card").style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<button onclick="showCard()">Вероника</button>
+
+<div class="card" id="card">
+
+<img src="images/veronika.jpg">
+
+<p>
+Это Вероника. И если честно — она просто ахуенная женщина. Она не просто красивая, она та самая редкая смесь красоты, характера и энергии, которая сразу цепляет. В ней есть что-то особенное: её взгляд, её улыбка, её манера говорить и двигаться. Когда она рядом, всё как будто становится ярче и интереснее.
+
+Вероника — это та женщина, которая умеет быть разной: сильной, когда нужно, нежной, когда рядом близкие люди, и уверенной в себе. В ней есть характер, стиль и какая-то естественная притягательность, которую невозможно подделать. Она умеет быть собой, и именно это делает её такой ахуенной.
+
+Она из тех людей, которые не пытаются казаться кем-то другим — она просто настоящая. И именно за это её можно уважать и восхищаться ею. У неё есть своя энергия, своя атмосфера, и рядом с ней хочется быть дольше, потому что она реально цепляет.
+
+Если говорить прямо — Вероника не просто красивая. Она очень ахуенная женщина, с которой этот мир выглядит намного интереснее. ❤️
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
